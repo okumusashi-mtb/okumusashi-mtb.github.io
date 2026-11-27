@@ -6,7 +6,7 @@ description: '出典: https://okumusashimtb.wixsite.com/omcweb/post/11-29飯能�
 source:
   type: omc-blog
   crawler: cal-omc-archive-fetch
-  fetched: '2026-11-20'
+  fetched: '2026-11-27'
   posts:
   - kind: announce
     url: https://okumusashimtb.wixsite.com/omcweb/post/11-29飯能市里山清掃活動のお知らせ
@@ -34,6 +34,3 @@ source:
       ●前日17時の気象庁発表による埼玉県南部の天気予報で、当日6時～12時の降水確率が50％以上の場合は作業を中止といたします。
 
       ご協力よろしくお願いいたします。
-    images:
-    - https://static.wixstatic.com/media/c3395c_5e644f5d2d99428d86bb61c59d93f904.jpg
-    - https://static.wixstatic.com/media/c3395c_58a6ea367ffd42b98475ed2951dcfbe0.jpg
