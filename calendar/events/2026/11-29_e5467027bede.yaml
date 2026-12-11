@@ -6,7 +6,7 @@ description: '出典: https://okumusashimtb.wixsite.com/omcweb/post/11-29飯能�
 source:
   type: omc-blog
   crawler: cal-omc-archive-fetch
-  fetched: '2026-12-04'
+  fetched: '2026-12-11'
   posts:
   - kind: announce
     url: https://okumusashimtb.wixsite.com/omcweb/post/11-29飯能市里山清掃活動のお知らせ
@@ -39,8 +39,6 @@ source:
     title: 11/29飯能市里山清掃活動の報告
     published: '2026-11-29'
     images:
-    - https://static.wixstatic.com/media/c3395c_5e644f5d2d99428d86bb61c59d93f904.jpg
-    - https://static.wixstatic.com/media/c3395c_58a6ea367ffd42b98475ed2951dcfbe0.jpg
     - https://static.wixstatic.com/media/c3395c_a99b3f4f45e3454fb40f62addca91407~mv2.jpg
     - https://static.wixstatic.com/media/c3395c_d3074c2c92ba48a2b8bdc67338ae42c3~mv2.jpg
     - https://static.wixstatic.com/media/c3395c_76001291e49446b6b4a99f2c903c9a9c~mv2.jpg
