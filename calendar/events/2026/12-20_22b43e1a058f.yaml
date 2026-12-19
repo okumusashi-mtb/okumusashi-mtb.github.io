@@ -1,12 +1,12 @@
-summary: 忘年ライド
+summary: 忘年ライド中止
 date: '2026-12-20'
 all_day: true
 category: ライド
-description: '出典: https://okumusashimtb.wixsite.com/omcweb/post/12-20忘年ライドのお知らせ'
+description: '出典: https://okumusashimtb.wixsite.com/omcweb/post/12-20忘年ライド中止のお知らせ'
 source:
   type: omc-blog
   crawler: cal-omc-archive-fetch
-  fetched: '2026-12-12'
+  fetched: '2026-12-19'
   posts:
   - kind: announce
     url: https://okumusashimtb.wixsite.com/omcweb/post/12-20忘年ライドのお知らせ
@@ -28,3 +28,20 @@ source:
       【注意事項】
       ●各自で水分補給やおやつの準備をお願いします。
       ●前日17時の気象庁発表による埼玉県南部の天気予報で、当日6時～12時の降水確率が50％以上の場合は活動を中止といたします。
+  - kind: announce
+    url: https://okumusashimtb.wixsite.com/omcweb/post/12-20忘年ライド中止のお知らせ
+    title: 12/20忘年ライド中止のお知らせ
+    published: '2026-12-19'
+    body: |-
+      12/20（日）の忘年ライドは残念ですが、開催時間帯の雨予報が50%を超えましたので中止といたします。
+
+      忘年会の詳細は以下になります。今年の活動などを振り返る交流の場となりますので、ぜひご参加ください。
+
+      日時：12月20日（日）14:00〜
+      場所；Studio TECOLO（飯能市柳町20-20）https://studio.tecoli.com/studio/
+      会費：3000円（ワンドリンク付き）。学生は無料。食べ物や飲み物の持ちよりも歓迎です。
+
+      今年も会員の皆さんに多大なご協力をいただきました。来年も地域と連携しながら、里山整備を行ってまいりますので、各活動へのご参加をお願いいたします。それではよいお年を！
+    images:
+    - https://static.wixstatic.com/media/c3395c_5e644f5d2d99428d86bb61c59d93f904.jpg
+    - https://static.wixstatic.com/media/c3395c_58a6ea367ffd42b98475ed2951dcfbe0.jpg
