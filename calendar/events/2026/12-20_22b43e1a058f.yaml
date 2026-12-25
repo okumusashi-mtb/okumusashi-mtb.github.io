@@ -6,7 +6,7 @@ description: '出典: https://okumusashimtb.wixsite.com/omcweb/post/忘年会中
 source:
   type: omc-blog
   crawler: cal-omc-archive-fetch
-  fetched: '2026-12-20'
+  fetched: '2026-12-25'
   posts:
   - kind: announce
     url: https://okumusashimtb.wixsite.com/omcweb/post/12-20忘年ライドのお知らせ
@@ -49,6 +49,3 @@ source:
     body: |-
       本日午後からは降雪予報のため、忘年ライドに続き、忘年会も中止といたします。
       直前の判断となり申し訳ありませんが、安全第一ということでご了承いただけますと幸いです。よろしくお願いいたします。
-    images:
-    - https://static.wixstatic.com/media/c3395c_5e644f5d2d99428d86bb61c59d93f904.jpg
-    - https://static.wixstatic.com/media/c3395c_58a6ea367ffd42b98475ed2951dcfbe0.jpg
